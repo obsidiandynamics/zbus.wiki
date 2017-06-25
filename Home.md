@@ -1,1 +1,1 @@
-[[images/zbus-logo.png]]
+[[/images/zbus-logo.png]]
